@@ -1,0 +1,11 @@
+{
+  "name": "nodejs-simple-web-server",
+  "version": "1.0.0",
+  "description": "Assignment 6: Simple Web Server with Node.js http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Divyansh Chauhan",
+  "license": "ISC"
+}
